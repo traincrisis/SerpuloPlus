@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Thorium Power Node
+description: An advanced thorium power node with greater range.
+size: 2
+health: 360
+# Range is 500 tiles
+laserRange: 35
+maxNodes: 60
+underBullets: true
+crushFragile: true
+
+requirements: [
+  thorium/20
+  lead/40
+  silicon/20
+]
+
+category: power
+research: thorium-power-node

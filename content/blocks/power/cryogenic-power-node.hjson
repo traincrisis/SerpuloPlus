@@ -1,0 +1,18 @@
+type: PowerNode
+name: Cryogenic Power Node
+description: Transmits power to connected nodes. The node will receive power from or supply power to any adjacent blocks.
+size: 1
+health: 240
+# Range is 500 tiles
+laserRange: 32
+maxNodes: 70
+underBullets: true
+crushFragile: true
+
+requirements: [
+  cryogenic-alloy/64
+  lead/192
+]
+
+category: power
+research: neoplastic-power-node

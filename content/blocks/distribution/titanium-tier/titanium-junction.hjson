@@ -1,0 +1,15 @@
+type: Junction
+name: Titanium Junction
+description: Acts as a bridge for two crossing conveyor belts. Faster and stronger than a standard junction.
+size: 1
+speed: 20
+displayedSpeed: 17
+health: 50
+
+requirements: [
+  copper/3
+  titanium/1
+]
+
+category: distribution
+research: titanium-blocked-conveyor

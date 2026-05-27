@@ -1,0 +1,30 @@
+type: Drill
+name: Ultimatter Drill
+description: The final drill, derived from the cryogenic drill. Mines at a faster pace than a cryogenic drill. 
+size: 4
+health: 410
+tier: 7
+drillTime: 25
+hasLiquids: true
+liquidCapacity: 100
+# 1.6 * 1.6 = 2.56x speed boost
+liquidBoostIntensity: 2.0
+itemCapacity: 70
+
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+
+requirements: [
+  surge-alloy/70
+  cryogenic-alloy/75
+  ultimatter-alloy/85
+]
+
+category: production
+research: cryogenic-drill

@@ -1,0 +1,18 @@
+type: PowerNode
+name: Thorium Power Node
+description: Transmits power to connected nodes. The node will receive power from or supply power to any adjacent blocks.
+size: 1
+health: 90
+# Range is 500 tiles
+laserRange: 24
+maxNodes: 40
+underBullets: true
+crushFragile: true
+
+requirements: [
+  thorium/8
+  lead/24
+]
+
+category: power
+research: titanium-power-node

@@ -1,0 +1,16 @@
+type: Junction
+name: Surge Junction
+description: Acts as a bridge for two crossing conveyor belts. Faster and stronger than a thorium junction.
+size: 1
+speed: 6
+displayedSpeed: 35
+capacity: 36
+health: 120
+
+requirements: [
+  plastanium/3
+  surge-alloy/1
+]
+
+category: distribution
+research: surge-blocked-conveyor

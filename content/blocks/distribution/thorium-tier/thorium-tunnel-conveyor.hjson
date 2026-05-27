@@ -1,0 +1,15 @@
+type: DuctBridge
+name: Thorium Tunnel Conveyor
+description: Transports items under structures and terrain. Does not accept manual control. Stronger and longer range than a titanium tunnel conveyor.
+size: 1
+health: 90
+range: 8
+speed: 4
+crushFragile: true
+
+requirements: [
+  thorium/3
+]
+
+category: distribution
+research: thorium-bridge-conveyor

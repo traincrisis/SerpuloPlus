@@ -1,0 +1,13 @@
+type: Wall
+name: Gigantic Surge Wall
+description: "Protects structures from enemy projectiles, periodically releasing electric arcs upon contact."
+size: 4
+health: 14720
+lightningChance: 0.05
+
+requirements: [
+  surge-alloy/96
+]
+
+category: defense
+research: surge-wall-huge

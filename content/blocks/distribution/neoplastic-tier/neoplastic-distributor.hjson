@@ -1,0 +1,14 @@
+type: Router
+name: Neoplastic Distributor
+description: Distributes input items to 7 output directions equally. Stronger than a surge distributor.
+size: 2
+health: 720
+
+requirements: [
+  thorium/4
+  phase-fabric/4
+  neoplastic-alloy/4
+]
+
+category: distribution
+research: neoplastic-router

@@ -1,0 +1,16 @@
+type: Junction
+name: Neoplastic Junction
+description: Acts as a bridge for two crossing conveyor belts. Faster and stronger than a surge junction.
+size: 1
+speed: 0
+displayedSpeed: 50
+capacity: 80
+health: 170
+
+requirements: [
+  phase-fabric/3
+  neoplastic-alloy/1
+]
+
+category: distribution
+research: neoplastic-blocked-conveyor

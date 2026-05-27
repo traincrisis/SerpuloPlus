@@ -1,0 +1,14 @@
+type: Router
+name: Ultimatter Distributor
+description: Distributes input items to 7 output directions equally. The best distributor to exist, stronger than a cryogenic distributor.
+size: 2
+health: 1240
+
+requirements: [
+  phase-fabric/4
+  neoplastic-alloy/4
+  ultimatter-alloy/4
+]
+
+category: distribution
+research: ultimatter-router

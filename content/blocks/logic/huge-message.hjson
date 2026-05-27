@@ -1,0 +1,14 @@
+type: MessageBlock
+name: Huge Message
+description: Stores a message for communication between allies.
+size: 3
+maxTextLength: 2700
+
+requirements: [
+  copper/40
+  graphite/40
+  silicon/25
+]
+
+category: logic
+research: large-message

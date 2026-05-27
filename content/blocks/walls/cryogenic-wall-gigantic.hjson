@@ -1,0 +1,14 @@
+type: Wall
+name: Gigantic Cryogenic Wall
+description: "Protects structures from enemy projectiles, reflecting most bullets upon impact."
+size: 4
+health: 29760
+chanceDeflect: 40
+flashHit: true
+
+requirements: [
+  cryogenic-alloy/96
+]
+
+category: defense
+research: cryogenic-wall-huge

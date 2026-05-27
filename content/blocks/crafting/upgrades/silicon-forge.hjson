@@ -1,6 +1,6 @@
 type: AttributeCrafter
 name: Silicon Forge
-description: Refines silicon from sand and coal, using magmatite and lava as additional heat sources, and requires cryofluid as coolant. More efficient in hot locations.
+description: Refines silicon from sand and coal, using magmatite and lava as additional heat sources, and requires quantofluid as coolant. More efficient in hot locations.
 size: 5
 hasItems: true
 hasLiquids: true
@@ -43,7 +43,7 @@ consumes: {
   // Use 'liquids' array to support multiple types
   liquids: [
     lava/0.3
-    cryofluid/0.1
+    quantofluid/0.1
   ]
 }
 
@@ -51,7 +51,7 @@ outputItem: silicon/24
 
 requirements: [
   metaglass/360
-  titanium/280
+  thorium/280
   silicon/350
   plastanium/95
   phase-fabric/255

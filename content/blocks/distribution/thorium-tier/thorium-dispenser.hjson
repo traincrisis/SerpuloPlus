@@ -1,0 +1,15 @@
+type: Router
+name: Thorium Dispenser
+description: Distributes input items to 11 output directions equally. Stronger than a titanium dispenser.
+size: 3
+health: 810
+
+requirements: [
+  lead/8
+  metaglass/8
+  thorium/8
+  graphite/8
+]
+
+category: distribution
+research: thorium-distributor

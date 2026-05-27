@@ -1,0 +1,13 @@
+type: Router
+name: Titanium Router
+description: Distributes input items to 3 output directions equally. Stronger than a standard router.
+size: 1
+health: 60
+
+requirements: [
+  copper/3
+  titanium/3
+]
+
+category: distribution
+research: titanium-junction

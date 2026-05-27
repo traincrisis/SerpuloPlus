@@ -52,10 +52,10 @@ drawer: {
 
 requirements: [
   metaglass/465
-  titanium/555
+  thorium/555
   phase-fabric/345
   silicon/225
-  graphite/405
+  plastanium/405
 ]
 
 category: crafting

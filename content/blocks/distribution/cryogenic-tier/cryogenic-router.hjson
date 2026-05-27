@@ -1,0 +1,13 @@
+type: Router
+name: Cryogenic Router
+description: Distributes input items to 3 output directions equally. Stronger than a neoplastic router.
+size: 1
+health: 240
+
+requirements: [
+  surge-alloy/3
+  cryogenic-alloy/3
+]
+
+category: distribution
+research: cryogenic-junction

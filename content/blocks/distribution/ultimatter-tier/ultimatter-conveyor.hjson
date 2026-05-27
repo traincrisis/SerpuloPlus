@@ -1,0 +1,16 @@
+type: Conveyor
+name: Ultimatter Conveyor
+description: Transports items forward. The best conveyor to exist, faster than a cryogenic conveyor.
+size: 1
+health: 315
+speed: 0.50
+displayedSpeed: 75
+
+requirements: [
+  phase-fabric/1
+  neoplastic-alloy/1
+  ultimatter-alloy/1
+]
+
+category: distribution
+research: cryogenic-conveyor

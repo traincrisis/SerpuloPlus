@@ -1,0 +1,15 @@
+type: OverflowGate
+name: Surge Underflow Gate
+description: Opposite of an overflow gate. Outputs to the front if the left and right paths are blocked. Stronger than a thorium underflow gate.
+size: 1
+health: 90
+invert: true
+
+requirements: [
+  copper/4
+  lead/2
+  surge-alloy/2
+]
+
+category: distribution
+research: surge-overflow-gate

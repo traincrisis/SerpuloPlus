@@ -1,0 +1,13 @@
+type: Router
+name: Neoplastic Router
+description: Distributes input items to 3 output directions equally. Stronger than a surge router.
+size: 1
+health: 180
+
+requirements: [
+  phase-fabric/3
+  neoplastic-alloy/3
+]
+
+category: distribution
+research: neoplastic-junction

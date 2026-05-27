@@ -1,0 +1,17 @@
+type: BufferedItemBridge
+name: Ultimatter Bridge Conveyor
+description: Transports items over terrain or buildings. The best bridge conveyor to exist, stronger and longer range than a cryogenic bridge conveyor.
+size: 1
+health: 310
+range: 16
+bufferCapacity: 14
+arrowSpacing: 6
+speed: 74.0
+
+requirements: [
+  phase-fabric/6
+  neoplastic-alloy/6
+  cryogenic-alloy/6
+]
+category: distribution
+research: ultimatter-router

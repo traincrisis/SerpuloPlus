@@ -1,0 +1,14 @@
+type: OverflowGate
+name: Thorium Overflow Gate
+description: Only outputs items to the left and right if the front path is blocked. Stronger than a titanium overflow gate.
+size: 1
+health: 90
+
+requirements: [
+  copper/4
+  lead/2
+  thorium/2
+]
+
+category: distribution
+research: thorium-router

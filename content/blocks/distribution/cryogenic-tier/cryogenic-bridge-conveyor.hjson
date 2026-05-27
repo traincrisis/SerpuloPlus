@@ -1,0 +1,17 @@
+type: BufferedItemBridge
+name: Cryogenic Bridge Conveyor
+description: Transports items over terrain or buildings. Stronger and longer range than a neoplastic bridge conveyor.
+size: 1
+health: 240
+range: 14
+bufferCapacity: 14
+arrowSpacing: 6
+speed: 74.0
+
+requirements: [
+  titanium/6
+  surge-alloy/6
+  cryogenic-alloy/6
+]
+category: distribution
+research: cryogenic-router

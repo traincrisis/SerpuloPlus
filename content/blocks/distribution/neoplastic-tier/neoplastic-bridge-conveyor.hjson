@@ -1,0 +1,17 @@
+type: BufferedItemBridge
+name: Neoplastic Bridge Conveyor
+description: Transports items over terrain or buildings. Stronger and longer range than a surge bridge conveyor.
+size: 1
+health: 180
+range: 12
+bufferCapacity: 14
+arrowSpacing: 6
+speed: 74.0
+
+requirements: [
+  thorium/6
+  phase-fabric/6
+  neoplastic-alloy/6
+]
+category: distribution
+research: neoplastic-router

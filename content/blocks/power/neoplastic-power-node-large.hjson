@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Neoplastic Power Node
+description: An advanced neoplastic power node with greater range.
+size: 2
+health: 720
+# Range is 500 tiles
+laserRange: 34
+maxNodes: 80
+underBullets: true
+crushFragile: true
+
+requirements: [
+  neoplastic-alloy/80
+  lead/160
+  silicon/80
+]
+
+category: power
+research: neoplastic-power-node

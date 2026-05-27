@@ -1,0 +1,15 @@
+type: Router
+name: Ultimatter Dispenser
+description: Distributes input items to 11 output directions equally. The best dispenser to exist, stronger than a cryogenic dispenser.
+size: 3
+health: 2790
+
+requirements: [
+  phase-fabric/8
+  neoplastic-alloy/8
+  ultimatter-alloy/8
+  graphite/8
+]
+
+category: distribution
+research: ultimatter-distributor

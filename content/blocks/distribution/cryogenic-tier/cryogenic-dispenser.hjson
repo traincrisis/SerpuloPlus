@@ -1,0 +1,15 @@
+type: Router
+name: Cryogenic Dispenser
+description: Distributes input items to 11 output directions equally. Stronger than a neoplastic dispenser.
+size: 3
+health: 2160
+
+requirements: [
+  titanium/8
+  surge-alloy/8
+  cryogenic-alloy/8
+  graphite/8
+]
+
+category: distribution
+research: cryogenic-distributor

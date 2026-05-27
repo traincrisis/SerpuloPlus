@@ -1,0 +1,12 @@
+type: Wall
+name: Huge Copper Wall
+description: "Protects structures from enemy projectiles."
+size: 3
+health: 2880
+
+requirements: [
+  copper/54
+]
+
+category: defense
+research: copper-wall-large

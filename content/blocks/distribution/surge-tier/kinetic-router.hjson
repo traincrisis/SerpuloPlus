@@ -1,0 +1,13 @@
+type: Router
+name: Surge Router
+description: Distributes input items to 3 output directions equally. Stronger than a thorium router.
+size: 1
+health: 130
+
+requirements: [
+  metaglass/3
+  surge-alloy/3
+]
+
+category: distribution
+research: surge-junction

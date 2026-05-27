@@ -1,0 +1,18 @@
+type: LogicDisplay
+name: Gigantic Logic Display
+description: Displays arbitrary graphics from a logic processor.
+size: 16
+# unfortunately mindustry doesnt allow for blocks bigger than 16x16, would be 24x24 if there wasnt a limit
+displaySize: 496
+
+requirements: [
+  lead/605
+  metaglass/550
+  silicon/605
+  phase-fabric/575
+  surge-alloy/275
+  plastanium/425
+]
+
+category: logic
+research: huge-logic-display

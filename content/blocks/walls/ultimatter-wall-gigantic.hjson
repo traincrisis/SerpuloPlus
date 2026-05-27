@@ -1,0 +1,16 @@
+type: Wall
+name: Gigantic Ultimatter Wall
+description: "Protects structures from enemy projectiles, periodically releasing electric arcs upon contact, and reflecting most bullets upon impact."
+size: 4
+health: 43200
+chanceDeflect: 80
+flashHit: true
+lightningChance: 0.4
+lightningDamage: 160
+lightningColor: 7d3191
+requirements: [
+  ultimatter-alloy/96
+]
+
+category: defense
+research: ultimatter-wall-huge

@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Titanium Power Node
+description: An advanced titanium power node with greater range.
+size: 2
+health: 240
+# Range is 500 tiles
+laserRange: 30
+maxNodes: 30
+underBullets: true
+crushFragile: true
+
+requirements: [
+  titanium/10
+  lead/20
+  silicon/10
+]
+
+category: power
+research: titanium-power-node

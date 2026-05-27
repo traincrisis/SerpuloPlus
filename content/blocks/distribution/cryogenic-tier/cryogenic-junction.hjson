@@ -1,0 +1,16 @@
+type: Junction
+name: Cryogenic Junction
+description: Acts as a bridge for two crossing conveyor belts. Faster and stronger than a neoplastic junction.
+size: 1
+speed: 0
+displayedSpeed: 60
+capacity: 100
+health: 230
+
+requirements: [
+  surge-alloy/3
+  cryogenic-alloy/1
+]
+
+category: distribution
+research: cryogenic-blocked-conveyor

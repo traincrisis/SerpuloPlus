@@ -1,0 +1,15 @@
+type: OverflowGate
+name: Titanium Underflow Gate
+description: Opposite of an overflow gate. Outputs to the front if the left and right paths are blocked. Stronger than a standard underflow gate.
+size: 1
+health: 60
+invert: true
+
+requirements: [
+  copper/4
+  lead/2
+  titanium/2
+]
+
+category: distribution
+research: titanium-overflow-gate

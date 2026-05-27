@@ -1,0 +1,18 @@
+type: PowerNode
+name: Ultimatter Power Node
+description: Transmits power to connected nodes. The node will receive power from or supply power to any adjacent blocks.
+size: 1
+health: 310
+# Range is 500 tiles
+laserRange: 35
+maxNodes: 100
+underBullets: true
+crushFragile: true
+
+requirements: [
+  ultimatter-alloy/128
+  lead/384
+]
+
+category: power
+research: neoplastic-power-node

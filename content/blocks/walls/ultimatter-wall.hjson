@@ -1,0 +1,16 @@
+type: Wall
+name: Ultimatter Wall
+description: "Protects structures from enemy projectiles, periodically releasing electric arcs upon contact, and reflecting most bullets upon impact."
+size: 1
+health: 2700
+chanceDeflect: 80
+flashHit: true
+lightningChance: 0.4
+lightningDamage: 160
+lightningColor: 7d3191
+requirements: [
+  ultimatter-alloy/6
+]
+
+category: defense
+research: cryogenic-wall

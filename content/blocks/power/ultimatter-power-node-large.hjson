@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Ultimatter Power Node
+description: The final ultimatter power node with greater range.
+size: 2
+health: 1240
+# Range is 500 tiles
+laserRange: 40
+maxNodes: 200
+underBullets: true
+crushFragile: true
+
+requirements: [
+  ultimatter-alloy/320
+  lead/640
+  silicon/320
+]
+
+category: power
+research: ultimatter-power-node

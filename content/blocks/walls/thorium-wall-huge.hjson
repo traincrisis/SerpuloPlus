@@ -1,0 +1,12 @@
+type: Wall
+name: Huge Thorium Wall
+description: "Protects structures from enemy projectiles."
+size: 3
+health: 7200
+
+requirements: [
+  thorium/54
+]
+
+category: defense
+research: thorium-wall-large

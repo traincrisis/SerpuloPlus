@@ -1,0 +1,16 @@
+type: Junction
+name: Thorium Junction
+description: Acts as a bridge for two crossing conveyor belts. Faster and stronger than a titanium junction.
+size: 1
+speed: 13
+displayedSpeed: 24
+capacity: 20
+health: 80
+
+requirements: [
+  metaglass/3
+  thorium/1
+]
+
+category: distribution
+research: thorium-blocked-conveyor

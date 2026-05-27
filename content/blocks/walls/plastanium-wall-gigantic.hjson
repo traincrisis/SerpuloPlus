@@ -1,0 +1,16 @@
+type: Wall
+name: Gigantic Plastanium Wall
+description: "Protects structures from enemy projectiles. Absorbs lasers and electric arcs. Blocks automatic power connections."
+size: 4
+health: 8000
+insulated: true
+absorbLasers: true
+schematicPriority: 10
+
+requirements: [
+  metaglass/32
+  plastanium/80
+]
+
+category: defense
+research: plastanium-wall-huge

@@ -1,0 +1,17 @@
+type: ArmoredConveyor
+name: Surge Blocked Conveyor
+description: Transports items forward. Faster than a thorium conveyor. Does not accept non-conveyor inputs from the sides.
+size: 1
+health: 135
+speed: 0.18
+displayedSpeed: 27
+
+requirements: [
+  metaglass/1
+  plastanium/1
+  surge-alloy/1
+  graphite/1
+]
+
+category: distribution
+research: kinetic-conveyor

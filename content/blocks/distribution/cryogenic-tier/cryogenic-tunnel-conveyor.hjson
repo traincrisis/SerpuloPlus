@@ -1,0 +1,15 @@
+type: DuctBridge
+name: Cryogenic Tunnel Conveyor
+description: Transports items under structures and terrain. Does not accept manual control. Stronger and longer range than a neoplastic tunnel conveyor.
+size: 1
+health: 240
+range: 14
+speed: 4
+crushFragile: true
+
+requirements: [
+  cryogenic-alloy/3
+]
+
+category: distribution
+research: cryogenic-bridge-conveyor

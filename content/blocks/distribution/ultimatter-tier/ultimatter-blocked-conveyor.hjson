@@ -1,0 +1,17 @@
+type: ArmoredConveyor
+name: Ultimatter Blocked Conveyor
+description: Transports items forward. The best conveyor to exist, faster than a cryogenic conveyor. Does not accept non-conveyor inputs from the sides.
+size: 1
+health: 315
+speed: 0.50
+displayedSpeed: 75
+
+requirements: [
+  phase-fabric/1
+  neoplastic-alloy/1
+  ultimatter-alloy/1
+  graphite/1
+]
+
+category: distribution
+research: ultimatter-conveyor

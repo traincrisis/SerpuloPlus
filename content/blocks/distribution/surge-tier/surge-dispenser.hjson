@@ -1,0 +1,15 @@
+type: Router
+name: Surge Dispenser
+description: Distributes input items to 11 output directions equally. Stronger than a thorium dispenser.
+size: 3
+health: 1170
+
+requirements: [
+  metaglass/8
+  plastanium/8
+  surge-alloy/8
+  graphite/8
+]
+
+category: distribution
+research: surge-distributor

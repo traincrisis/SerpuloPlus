@@ -1,0 +1,16 @@
+type: LogicDisplay
+name: Huge Logic Display
+description: Displays arbitrary graphics from a logic processor.
+size: 12
+displaySize: 368
+
+requirements: [
+  lead/405
+  metaglass/250
+  silicon/350
+  phase-fabric/275
+  plastanium/125
+]
+
+category: logic
+research: large-logic-display

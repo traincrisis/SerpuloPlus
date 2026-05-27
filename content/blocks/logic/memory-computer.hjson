@@ -1,0 +1,17 @@
+type: MemoryBlock
+name: Memory Computer
+description: Stores information for a logic processor. Collosal capacity.
+size: 4
+memoryCapacity: 2048
+
+requirements: [
+  copper/180
+  graphite/240
+  silicon/240
+  phase-fabric/120
+  plastanium/85
+  surge-alloy/25
+]
+
+category: logic
+research: memory-driver

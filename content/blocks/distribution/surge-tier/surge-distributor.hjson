@@ -1,0 +1,14 @@
+type: Router
+name: Surge Distributor
+description: Distributes input items to 7 output directions equally. Stronger than a thorium distributor.
+size: 2
+health: 520
+
+requirements: [
+  metaglass/4
+  plastanium/4
+  surge-alloy/4
+]
+
+category: distribution
+research: kinetic-router

@@ -1,0 +1,16 @@
+type: Conveyor
+name: Neoplastic Conveyor
+description: Transports items forward. Faster than a surge conveyor.
+size: 1
+health: 185
+speed: 0.25
+displayedSpeed: 37.5
+
+requirements: [
+  thorium/1
+  phase-fabric/1
+  neoplastic-alloy/1
+]
+
+category: distribution
+research: kinetic-conveyor

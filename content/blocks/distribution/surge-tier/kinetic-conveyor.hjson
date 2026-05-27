@@ -1,0 +1,16 @@
+type: Conveyor
+name: Surge Conveyor
+description: Transports items forward. Faster than a thorium conveyor.
+size: 1
+health: 135
+speed: 0.18
+displayedSpeed: 25
+
+requirements: [
+  metaglass/1
+  plastanium/1
+  surge-alloy/1
+]
+
+category: distribution
+research: thorium-conveyor

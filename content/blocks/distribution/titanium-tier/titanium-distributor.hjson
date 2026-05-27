@@ -1,0 +1,14 @@
+type: Router
+name: Titanium Distributor
+description: Distributes input items to 7 output directions equally. Stronger than a standard distributor.
+size: 2
+health: 240
+
+requirements: [
+  copper/4
+  lead/4
+  titanium/4
+]
+
+category: distribution
+research: titanium-router

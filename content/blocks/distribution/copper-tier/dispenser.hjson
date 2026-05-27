@@ -1,0 +1,13 @@
+type: Router
+name: Dispenser
+description: Distributes input items to 11 output directions equally. 
+size: 3
+
+requirements: [
+  copper/8
+  lead/8
+  graphite/8
+]
+
+category: distribution
+research: distributor

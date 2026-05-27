@@ -1,0 +1,16 @@
+type: Conveyor
+name: Cryogenic Conveyor
+description: Transports items forward. Faster than a neoplastic conveyor.
+size: 1
+health: 245
+speed: 0.40
+displayedSpeed: 60
+
+requirements: [
+  titanium/1
+  surge-alloy/1
+  cryogenic-alloy/1
+]
+
+category: distribution
+research: neoplastic-conveyor

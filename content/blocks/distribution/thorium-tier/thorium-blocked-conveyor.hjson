@@ -1,0 +1,17 @@
+type: ArmoredConveyor
+name: Thorium Blocked Conveyor
+description: Transports items forward. Faster than a titanium conveyor. Does not accept non-conveyor inputs from the sides.
+size: 1
+health: 95
+speed: 0.13
+displayedSpeed: 12
+
+requirements: [
+  lead/1
+  metaglass/1
+  thorium/1
+  graphite/1
+]
+
+category: distribution
+research: thorium-conveyor

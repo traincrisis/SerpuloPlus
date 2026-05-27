@@ -1,0 +1,18 @@
+type: PowerNode
+name: Neoplastic Power Node
+description: Transmits power to connected nodes. The node will receive power from or supply power to any adjacent blocks.
+size: 1
+health: 180
+# Range is 500 tiles
+laserRange: 28
+maxNodes: 50
+underBullets: true
+crushFragile: true
+
+requirements: [
+  neoplastic-alloy/32
+  lead/96
+]
+
+category: power
+research: surge-power-node

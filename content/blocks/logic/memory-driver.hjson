@@ -1,0 +1,16 @@
+type: MemoryBlock
+name: Memory Driver
+description: Stores information for a logic processor. Massive capacity.
+size: 3
+memoryCapacity: 1152
+
+requirements: [
+  copper/90
+  graphite/160
+  silicon/160
+  phase-fabric/60
+  plastanium/35
+]
+
+category: logic
+research: memory-bank

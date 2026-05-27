@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Cryogenic Power Node
+description: An advanced cryogenic power node with greater range.
+size: 2
+health: 960
+# Range is 500 tiles
+laserRange: 37
+maxNodes: 110
+underBullets: true
+crushFragile: true
+
+requirements: [
+  cryogenic-alloy/160
+  lead/320
+  silicon/160
+]
+
+category: power
+research: cryogenic-power-node

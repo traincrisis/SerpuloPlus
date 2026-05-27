@@ -1,0 +1,15 @@
+type: Wall
+name: Huge Neoplastic Wall
+description: "Protects structures from enemy projectiles, periodically releasing electric arcs upon contact."
+size: 3
+health: 12960
+lightningChance: 0.2
+lightningDamage: 80
+lightningColor: c74e3e
+
+requirements: [
+  neoplastic-alloy/54
+]
+
+category: defense
+research: neoplastic-wall-large

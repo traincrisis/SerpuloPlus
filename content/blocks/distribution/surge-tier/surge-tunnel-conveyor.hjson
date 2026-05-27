@@ -1,0 +1,15 @@
+type: DuctBridge
+name: Surge Tunnel Conveyor
+description: Transports items under structures and terrain. Does not accept manual control. Stronger and longer range than a thorium tunnel conveyor.
+size: 1
+health: 130
+range: 10
+speed: 4
+crushFragile: true
+
+requirements: [
+  surge-alloy/3
+]
+
+category: distribution
+research: surge-bridge-conveyor

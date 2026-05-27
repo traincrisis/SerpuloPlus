@@ -1,0 +1,17 @@
+type: BufferedItemBridge
+name: Titanium Bridge Conveyor
+description: Transports items over terrain or buildings. Stronger and longer range than a standard bridge conveyor.
+size: 1
+health: 60
+range: 6
+bufferCapacity: 14
+arrowSpacing: 6
+speed: 74.0
+
+requirements: [
+  copper/6
+  lead/6
+  titanium/6
+]
+category: distribution
+research: titanium-router

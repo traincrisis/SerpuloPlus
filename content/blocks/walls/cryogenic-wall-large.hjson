@@ -1,0 +1,14 @@
+type: Wall
+name: Large Cryogenic Wall
+description: "Protects structures from enemy projectiles, reflecting most bullets upon impact."
+size: 2
+health: 7440
+chanceDeflect: 40
+flashHit: true
+
+requirements: [
+  cryogenic-alloy/24
+]
+
+category: defense
+research: cryogenic-wall

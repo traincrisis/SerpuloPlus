@@ -1,0 +1,30 @@
+type: Drill
+name: Thorium Drill
+description: An industrial drill, derived from the Titanium Drill. Mines at a faster pace than a titanium drill.
+size: 2
+tier: 4
+health: 210
+drillTime: 240
+hasLiquids: true
+liquidCapacity: 60
+# 1.6 * 1.6 = 2.56x speed boost
+liquidBoostIntensity: 1.6
+itemCapacity: 30
+
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+
+requirements: [
+  silicon/30
+  graphite/35
+  thorium/45
+]
+
+category: production
+research: titanium-drill

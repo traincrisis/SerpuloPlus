@@ -1,0 +1,15 @@
+type: Router
+name: Titanium Dispenser
+description: Distributes input items to 11 output directions equally. Stronger than a standard dispenser.
+size: 3
+health: 540
+
+requirements: [
+  copper/8
+  lead/8
+  titanium/8
+  graphite/8
+]
+
+category: distribution
+research: titanium-distributor

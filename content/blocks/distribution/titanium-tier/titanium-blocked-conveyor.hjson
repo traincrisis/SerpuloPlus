@@ -1,0 +1,17 @@
+type: ArmoredConveyor
+name: Titanium Blocked Conveyor
+description: Transports items forward. Faster than a standard conveyor. Does not accept non-conveyor inputs from the sides.
+size: 1
+health: 65
+speed: 0.08
+displayedSpeed: 11
+
+requirements: [
+  copper/1
+  lead/1
+  titanium/1
+  graphite/1
+]
+
+category: distribution
+research: titanium-conveyor

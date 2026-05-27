@@ -1,0 +1,13 @@
+type: Router
+name: Thorium Router
+description: Distributes input items to 3 output directions equally. Stronger than a titanium router.
+size: 1
+health: 90
+
+requirements: [
+  metaglass/3
+  thorium/3
+]
+
+category: distribution
+research: thorium-junction

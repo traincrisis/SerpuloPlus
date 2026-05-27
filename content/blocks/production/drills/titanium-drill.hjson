@@ -1,0 +1,30 @@
+type: Drill
+name: Titanium Drill
+description: An advanced drill, derived from the pneumatic drill. Mines at a faster pace than a pneumatic drill. 
+size: 2
+tier: 3
+health: 180
+drillTime: 340
+hasLiquids: true
+liquidCapacity: 40
+# 1.6 * 1.6 = 2.56x speed boost
+liquidBoostIntensity: 1.6
+itemCapacity: 20
+
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+
+requirements: [
+  silicon/20
+  graphite/25
+  titanium/35
+]
+
+category: production
+research: pneumatic-drill

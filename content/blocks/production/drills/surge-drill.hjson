@@ -1,0 +1,30 @@
+type: Drill
+name: Surge Drill
+description: An improved industrial drill, derived from the thorium drill. Mines at a faster pace than a thorium drill. 
+size: 3
+tier: 5
+health: 230
+drillTime: 210
+hasLiquids: true
+liquidCapacity: 80
+# 1.6 * 1.6 = 2.56x speed boost
+liquidBoostIntensity: 1.6
+itemCapacity: 40
+
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+
+requirements: [
+  silicon/40
+  plastanium/45
+  surge-alloy/55
+]
+
+category: production
+research: thorium-drill

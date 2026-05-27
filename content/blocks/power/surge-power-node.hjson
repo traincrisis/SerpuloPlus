@@ -1,0 +1,18 @@
+type: PowerNode
+name: Surge Power Node
+description: Transmits power to connected nodes. The node will receive power from or supply power to any adjacent blocks.
+size: 1
+health: 130
+# Range is 500 tiles
+laserRange: 28
+maxNodes: 50
+underBullets: true
+crushFragile: true
+
+requirements: [
+  surge-alloy/16
+  lead/48
+]
+
+category: power
+research: thorium-power-node

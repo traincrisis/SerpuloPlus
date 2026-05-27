@@ -1,0 +1,14 @@
+type: DuctBridge
+name: Tunnel Conveyor
+description: Transports items under structures and terrain. Does not accept manual control.
+size: 1
+range: 4
+speed: 4
+crushFragile: true
+
+requirements: [
+  copper/3
+]
+
+category: distribution
+research: bridge-conveyor

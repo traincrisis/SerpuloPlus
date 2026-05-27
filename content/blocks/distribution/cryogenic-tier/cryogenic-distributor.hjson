@@ -1,0 +1,14 @@
+type: Router
+name: Cryogenic Distributor
+description: Distributes input items to 7 output directions equally. Stronger than a neoplastic distributor.
+size: 2
+health: 960
+
+requirements: [
+  titanium/4
+  surge-alloy/4
+  cryogenic-alloy/4
+]
+
+category: distribution
+research: cryogenic-router

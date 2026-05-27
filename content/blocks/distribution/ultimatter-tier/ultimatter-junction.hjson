@@ -1,0 +1,16 @@
+type: Junction
+name: Ultimatter Junction
+description: Acts as a bridge for two crossing conveyor belts. The best junction to exist, faster and stronger than a cryogenic junction.
+size: 1
+speed: 0
+displayedSpeed: 75
+capacity: 120
+health: 300
+
+requirements: [
+  neoplastic-alloy/3
+  ultimatter-alloy/1
+]
+
+category: distribution
+research: ultimatter-blocked-conveyor

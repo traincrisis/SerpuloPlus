@@ -1,0 +1,12 @@
+type: Wall
+name: Gigantic Titanium Wall
+description: "Protects structures from enemy projectiles."
+size: 4
+health: 7040
+
+requirements: [
+  titanium/96
+]
+
+category: defense
+research: titanium-wall-huge

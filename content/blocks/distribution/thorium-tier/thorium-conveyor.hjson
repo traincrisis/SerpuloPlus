@@ -1,0 +1,16 @@
+type: Conveyor
+name: Thorium Conveyor
+description: Transports items forward. Faster than a titanium conveyor.
+size: 1
+health: 95
+speed: 0.13
+displayedSpeed: 18
+
+requirements: [
+  lead/1
+  metaglass/1
+  thorium/1
+]
+
+category: distribution
+research: armored-conveyor

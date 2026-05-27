@@ -1,0 +1,19 @@
+type: PowerNode
+name: Large Surge Power Node
+description: An advanced surge power node with greater range.
+size: 2
+health: 520
+# Range is 500 tiles
+laserRange: 38
+maxNodes: 80
+underBullets: true
+crushFragile: true
+
+requirements: [
+  surge-alloy/40
+  lead/80
+  silicon/40
+]
+
+category: power
+research: surge-power-node

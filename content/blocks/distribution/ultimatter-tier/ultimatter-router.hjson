@@ -1,0 +1,14 @@
+type: Router
+name: Ultimatter Router
+description: Distributes input items to 3 output directions equally. The best router to exist, stronger than a cryogenic router.
+details: "Why did you ever want to research this? It's just yet another router, this time supercharged with the power of Ultimatter."
+size: 1
+health: 310
+
+requirements: [
+  neoplastic-alloy/3
+  ultimatter-alloy/3
+]
+
+category: distribution
+research: ultimatter-junction

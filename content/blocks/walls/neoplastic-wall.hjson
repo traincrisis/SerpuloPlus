@@ -1,0 +1,15 @@
+type: Wall
+name: Neoplastic Wall
+description: "Protects structures from enemy projectiles, periodically releasing electric arcs upon contact."
+size: 1
+health: 1440
+lightningChance: 0.2
+lightningDamage: 80
+lightningColor: c74e3e
+
+requirements: [
+  neoplastic-alloy/6
+]
+
+category: defense
+research: surge-wall

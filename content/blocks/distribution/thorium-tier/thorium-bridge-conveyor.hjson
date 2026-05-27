@@ -1,0 +1,17 @@
+type: BufferedItemBridge
+name: Thorium Bridge Conveyor
+description: Transports items over terrain or buildings. Stronger and longer range than a titanium bridge conveyor.
+size: 1
+health: 90
+range: 8
+bufferCapacity: 14
+arrowSpacing: 6
+speed: 74.0
+
+requirements: [
+  lead/6
+  metaglass/6
+  thorium/6
+]
+category: distribution
+research: thorium-router

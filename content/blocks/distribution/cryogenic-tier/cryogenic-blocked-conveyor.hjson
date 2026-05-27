@@ -1,0 +1,17 @@
+type: ArmoredConveyor
+name: Cryogenic Blocked Conveyor
+description: Transports items forward. Faster than a neoplastic conveyor. Does not accept non-conveyor inputs from the sides.
+size: 1
+health: 245
+speed: 0.40
+displayedSpeed: 60
+
+requirements: [
+  titanium/1
+  surge-alloy/1
+  cryogenic-alloy/1
+  graphite/1
+]
+
+category: distribution
+research: cryogenic-conveyor

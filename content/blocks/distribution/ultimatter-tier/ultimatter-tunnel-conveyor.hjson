@@ -1,0 +1,15 @@
+type: DuctBridge
+name: Ultimatter Tunnel Conveyor
+description: Transports items under structures and terrain. Does not accept manual control. The best tunnel conveyor to exist, stronger and longer range than a cryogenic tunnel conveyor.
+size: 1
+health: 310
+range: 16
+speed: 4
+crushFragile: true
+
+requirements: [
+  ultimatter-alloy/3
+]
+
+category: distribution
+research: ultimatter-bridge-conveyor

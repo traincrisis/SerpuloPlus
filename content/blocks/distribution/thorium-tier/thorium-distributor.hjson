@@ -1,0 +1,14 @@
+type: Router
+name: Thorium Distributor
+description: Distributes input items to 7 output directions equally. Stronger than a titanium distributor.
+size: 2
+health: 360
+
+requirements: [
+  lead/4
+  metaglass/4
+  thorium/4
+]
+
+category: distribution
+research: thorium-router

@@ -1,0 +1,30 @@
+type: Drill
+name: Neoplastic Drill
+description: A highly advanced drill, derived from the surge drill. Mines at a faster pace than a surge drill. 
+size: 4
+health: 280
+tier: 6
+drillTime: 150
+hasLiquids: true
+liquidCapacity: 100
+# 1.6 * 1.6 = 2.56x speed boost
+liquidBoostIntensity: 1.6
+itemCapacity: 50
+
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+
+requirements: [
+  silicon/50
+  phase-fabric/55
+  neoplastic-alloy/65
+]
+
+category: production
+research: surge-drill

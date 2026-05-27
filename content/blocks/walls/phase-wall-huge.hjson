@@ -1,0 +1,14 @@
+type: Wall
+name: Huge Phase Wall
+description: "Protects structures from enemy projectiles, reflecting most bullets upon impact."
+size: 3
+health: 5400
+chanceDeflect: 10
+flashHit: true
+
+requirements: [
+  phase-fabric/54
+]
+
+category: defense
+research: phase-wall-large
