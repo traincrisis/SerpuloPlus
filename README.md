@@ -15,7 +15,7 @@ Features:
 Upcoming features:
 - T6 and T7 units
 - A few new sectors
-- Tiers for more blocks: drills, turrets, and conveyors
+- Nuclear tech
 ---
 *Note: This mod is currently in development and unfinished. More content will be added!
 The mod is designed for the latest version of the game, V8. If you are using V7 (Build 146), the mod will not work.*
