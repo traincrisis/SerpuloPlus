@@ -1,0 +1,18 @@
+type: Drill
+name: Compact Ultimatter Drill
+description: The final drill, derived from the cryogenic drill. Mines at a faster pace than a cryogenic drill. Smaller than a standard ultimatter drill. Cannot be boosted.
+size: 3
+tier: 7
+health: 205
+drillTime: 160
+hasLiquids: false
+itemCapacity: 70
+
+requirements: [
+  surge-alloy/35
+  cryogenic-alloy/38
+  ultimatter-alloy/43
+]
+
+category: production
+research: ultimatter-drill

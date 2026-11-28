@@ -1,0 +1,14 @@
+type: SolarGenerator
+name: Medium Solar Panel
+description: Provides a small amount of power from the sun. More efficient than the standard solar panel.
+size: 2
+powerProduction: 0.42
+
+requirements: [
+  lead/30
+  silicon/32
+  titanium/15
+]
+
+category: power
+research: solar-panel

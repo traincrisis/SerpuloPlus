@@ -1,0 +1,16 @@
+type: Drill
+name: Compact Mechanical Drill
+description: When placed on an ore, outputs items at a slow pace indefinitely. Only capable of mining basic resources. Smaller than a standard mechanical drill. Cannot be boosted.
+size: 1
+tier: 2
+health: 80
+drillTime: 1200
+hasLiquids: false
+itemCapacity: 10
+
+requirements: [
+  copper/5
+]
+
+category: production
+research: mechanical-drill

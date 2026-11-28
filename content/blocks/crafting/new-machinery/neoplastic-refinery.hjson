@@ -39,7 +39,7 @@ drawer: {
     # Re-added the flame layer
     {
       type: DrawFlame
-      flameColor: ffc999
+      flameColor: ffc3a3
       flameRadius: 7.5
       flameRadiusMag: 2.5
     }

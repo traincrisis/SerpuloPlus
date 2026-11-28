@@ -1,0 +1,14 @@
+type: SolarGenerator
+name: Huge Solar Panel
+description: Provides a small amount of power from the sun. More efficient than the large solar panel.
+size: 4
+powerProduction: 2
+
+requirements: [
+  lead/80
+  silicon/90
+  neoplastic-alloy/30
+]
+
+category: power
+research: solar-panel-large

@@ -1,6 +1,6 @@
 type: LogicBlock
 name: Ultimatter Processor
-description: Runs a sequence of logic instructions in a loop. Can be used to control units and buildings. Faster than the ultimatter processor.
+description: Runs a sequence of logic instructions in a loop. Can be used to control units and buildings. Faster than the cryogenic processor.
 # vanilla styled description consistent with vanilla
 size: 5
 instructionsPerTick: 1000

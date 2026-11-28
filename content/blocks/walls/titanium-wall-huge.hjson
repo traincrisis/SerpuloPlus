@@ -9,4 +9,15 @@ requirements: [
 ]
 
 category: defense
-research: titanium-wall-large
+research: {
+  parent: titanium-wall-large
+  requirements: [
+    titanium/1700
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: abandonedWastes
+    }
+  ]
+}

@@ -5,7 +5,7 @@ size: 4
 liquidCapacity: 120
 
 # Exact output: 45.5 / 60 = 0.75833333333
-pumpAmount: 1
+pumpAmount: 0.75
 result: water
 attribute: water
 envRequired: 1 # Env.groundWater

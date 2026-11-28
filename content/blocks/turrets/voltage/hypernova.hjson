@@ -1,0 +1,83 @@
+type: PowerTurret
+name: Hypernova
+description: "Fires a powerful bullet that deals extreme damage and fragments twice at enemies over vast distances."
+size: 4
+range: 1080
+reload: 540
+shootCone: 15
+rotateSpeed: 2.5
+targetAir: true
+targetGround: true
+recoil: 6
+shake: 5
+
+accurateDelay: true
+
+shootSound: shootHypernova
+
+shootType: {
+    type: BasicBulletType
+    speed: 8
+    damage: 750
+    lifetime: 145
+    width: 16
+    height: 16
+    sprite: "shell"
+    
+    # Red theme colors matching the logic script's %ff3b3b / %ffaaaa sparks
+    backColor: ff3b3bff
+    frontColor: ffaaaaff
+    
+    smokeEffect: none
+    hitEffect: blastExplosion
+    despawnEffect: blastExplosion
+
+    fragVelocityMin: 1
+    fragVelocityMax: 1.5
+    fragRandomSpread: 360
+    
+    # Tier 1 Fragmentation: 10 smaller bullets
+    fragBullets: 10
+    fragBullet: {
+        type: BasicBulletType
+        speed: 3
+        damage: 500
+        lifetime: 45
+        width: 8
+        height: 8
+        backColor: ff3b3bff
+        frontColor: ffaaaaff
+        hitEffect: hitLancer
+        despawnEffect: none
+
+        # Tier 2 Fragmentation: 5 even smaller bullets per fragment
+        fragBullets: 5
+        fragBullet: {
+            type: BasicBulletType
+            speed: 4
+            damage: 250
+            lifetime: 60
+            width: 5
+            height: 5
+            backColor: ff3b3bff
+            frontColor: ffaaaaff
+            hitEffect: massiveExplosion
+            despawnEffect: massiveExplosion
+        }
+    }
+}
+
+consumes: {
+    power: 66.6666666667
+}
+
+requirements: [
+    lead/700
+    titanium/720
+    silicon/650
+    surge-alloy/850
+    neoplastic-alloy/1020
+]
+
+category: turret
+research: tesla

@@ -15,4 +15,17 @@ requirements: [
 ]
 
 category: power
-research: power-node
+research: {
+  parent: pneumatic-drill
+  requirements: [
+    titanium/100
+    lead/300
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: abandonedWastes
+    }
+  ]
+}
+

@@ -1,0 +1,18 @@
+type: Drill
+name: Compact Neoplastic Drill
+description: A highly advanced drill, derived from the surge drill. Mines at a faster pace than a surge drill. Smaller than a standard neoplastic drill. Cannot be boosted.
+size: 3
+tier: 6
+health: 140
+drillTime: 300
+hasLiquids: false
+itemCapacity: 50
+
+requirements: [
+  silicon/25
+  phase-fabric/28
+  neoplastic-alloy/33
+]
+
+category: production
+research: neoplastic-drill

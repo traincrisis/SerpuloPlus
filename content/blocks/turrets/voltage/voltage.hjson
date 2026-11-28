@@ -1,0 +1,44 @@
+type: PowerTurret
+name: Voltage
+description: "Fires a high-caliber piercing laser that temporarily disarms enemy weaponry."
+size: 2
+range: 120
+reload: 80 
+shootCone: 15
+rotateSpeed: 5
+targetAir: true
+targetGround: true
+recoil: 3
+# Updated to your preferred sound
+shootSound: shootLancer
+
+shootType: {
+    type: LaserBulletType
+    damage: 140
+    length: 120
+    width: 12
+    # Your specific neon green-cyan: 7cff8e
+    colors: [9e1e1e, c82d2d, ffffff]
+    status: disarmed
+    statusDuration: 60
+    hitEffect: hitLancer
+}
+
+consumes: {
+  power: 3
+  coolant: {
+    amount: 0.5
+  }
+}
+
+coolantMultiplier: 3
+
+requirements: [
+    lead/200
+    titanium/400
+    silicon/150
+    neoplastic-alloy/220
+]
+
+category: turret
+research: lancer

@@ -1,11 +1,11 @@
 name: "serpuloplus"
 displayName: "[[]#a179fa]Serpulo[[]white]+"
 author: "[[]#984cd7]ThePul[[]#833edd]lerCell"
-subtitle: "PR0.4: Everything will get an upgrade!"
-description: "A massive personalized content expansion for Serpulo.\nMost of the content in this mod is my vision for what I wanted to be in the game, yet isn't.\n\nContent included:\n- 2 more tiers for every vanilla crafter\n- The Alloy Trio, composed of Neoplastic, Cryogenic and Ultimatter alloys, each having its own large set of blocks made out of them\n- Four new fluids: Lubricant, Steam, Lava, and Quantofluid, plus a new ingredient called Magmatite\n- Liquid capsules, which allow for the transportation of liquids in the form of items, for things like cross-sector transportation via export, or long range transportation over terrain via mass driver.\n\nCredits:\n- Myself obviously, for implementing all the content in the mod.\n- red.id9990 for spriting the vanilla crafter upgrades\n- tinnphat_ for spriting almost every remaining block\n- giga_chad96 for the sprite of Voltage, and Tesla"
-version: "PR0.4"
+subtitle: "PR0.4.1: New resprites!"
+description: "A massive personalized content expansion for Serpulo.\nMost of the content in this mod is my vision for what I wanted to be in the game, yet isn't.\n\nContent included:\n- 2 more tiers for every vanilla crafter\n- The Alloy Trio, composed of Neoplastic, Cryogenic and Ultimatter alloys, each having its own large set of blocks made out of them\n- Four new fluids: Lubricant, Steam, Lava, and Quantofluid, plus a new ingredient called Magmatite\n- Liquid capsules, which allow for the transportation of liquids in the form of items, for things like cross-sector transportation via export, or long range transportation over terrain via mass driver.\n\nCredits:\n- Myself obviously, for implementing all the content in the mod.\n- red.id9990 for spriting the vanilla crafter upgrades.\n- tinnphat_ as the main spriter of the mod.\n- giga_chad96 for the sprite of Voltage + Tesla. \n- incitegaming_85274 as the mod's new spriter.\n\n[[]slate]The Multicrafter and HJSON++ libraries are required for this mod to work!"
+version: "PR0.4.1"
 minGameVersion: "157"
-dependencies: [ ]
+dependencies: ["multicrafter", "hjsonpp"]
 hidden: false
 contentOrder: [
     neoplastic-alloy
@@ -57,9 +57,9 @@ contentOrder: [
     diverge
     ??? # needs implementation
     ??? # needs implementation
-    voltage # needs implementation
+    voltage
     tesla
-    lightning # needs implementation
+    hypernova
     quartz # needs implementation
     vitreous
     randren
@@ -89,14 +89,24 @@ contentOrder: [
     thorium-rig
     explosive-drill # needs implementation
     mass-drill # needs implementation
+    compact-mechanical-drill
+    compact-pneumatic-drill
     scrap-drill
+    compact-scrap-drill
     titanium-drill
+    compact-titanium-drill
     armored-drill
+    compact-armored-drill
     thorium-drill
+    compact-thorium-drill
     surge-drill
+    compact-surge-drill
     neoplastic-drill
+    compact-neoplastic-drill
     cryogenic-drill
+    compact-cryogenic-drill
     ultimatter-drill
+    compact-ultimatter-drill
     blocked-conveyor
     tunnel-conveyor
     dispenser
@@ -182,34 +192,24 @@ contentOrder: [
     power-link
     steam-direct-generator
     cell-reactor
+    solar-panel-medium
+    solar-panel-huge
+    battery-medium
+    battery-huge
     titanium-power-node
     titanium-power-node-large
-    titanium-solar-panel
-    titanium-solar-panel-large
     armored-power-node
     armored-power-node-large
-    armored-solar-panel
-    armored-solar-panel-large
     thorium-power-node
     thorium-power-node-large
-    thorium-solar-panel
-    thorium-solar-panel-large
     surge-power-node
     surge-power-node-large
-    surge-solar-panel
-    surge-solar-panel-large
     neoplastic-power-node
     neoplastic-power-node-large
-    neoplastic-solar-panel
-    neoplastic-solar-panel-large
     cryogenic-power-node
     cryogenic-power-node-large
-    cryogenic-solar-panel
-    cryogenic-solar-panel-large
     ultimatter-power-node
     ultimatter-power-node-large
-    ultimatter-solar-panel
-    ultimatter-solar-panel-large
     copper-wall-huge
     copper-wall-gigantic
     lead-wall

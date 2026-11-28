@@ -1,0 +1,131 @@
+type: ItemTurret
+name: Diverge
+description: "Fires inaccurate, high-caliber artillery shells over extreme distances. Slower reload speed."
+size: 3
+range: 340
+reload: 110
+shootCone: 25
+rotateSpeed: 1.8
+targetAir: false
+targetGround: true
+recoil: 5
+shake: 4
+shootSound: shootRipple
+inaccuracy: 12
+ammoEjectBack: 5
+ammoUseEffect: casing3Double
+scaledHealth: 160
+
+shoot: {
+  type: ShootSimple
+  shots: 1
+}
+
+ammoTypes: {
+  graphite: {
+    type: ArtilleryBulletType
+    speed: 4.5
+    lifetime: 80
+    damage: 45
+    splashDamage: 65
+    splashDamageRadius: 32
+    width: 12
+    height: 12
+    hitEffect: blastExplosion
+    despawnEffect: blastExplosion
+    reloadMultiplier: 0.8
+  }
+  silicon: {
+    type: ArtilleryBulletType
+    speed: 4.5
+    lifetime: 80
+    damage: 40
+    splashDamage: 55
+    splashDamageRadius: 24
+    width: 11
+    height: 11
+    homingPower: 0.08
+    homingRange: 60
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+    reloadMultiplier: 1.5
+  }
+  pyratite: {
+    type: ArtilleryBulletType
+    speed: 4.2
+    lifetime: 85
+    damage: 35
+    splashDamage: 60
+    splashDamageRadius: 36
+    width: 12
+    height: 12
+    status: burning
+    statusDuration: 180
+    makeFire: true
+    frontColor: ffaa5f
+    backColor: d37f47
+    hitEffect: fireHit
+    despawnEffect: blastExplosion
+  }
+  thorium: {
+    type: ArtilleryBulletType
+    speed: 4.5
+    lifetime: 80
+    damage: 80
+    splashDamage: 110
+    splashDamageRadius: 28
+    width: 13
+    height: 13
+    frontColor: ffffff
+    backColor: fcc7e4
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+  blast-compound: {
+    type: ArtilleryBulletType
+    speed: 4.0
+    lifetime: 90
+    damage: 50
+    splashDamage: 140
+    splashDamageRadius: 48
+    width: 14
+    height: 14
+    status: blasted
+    statusDuration: 120
+    frontColor: ffffff
+    backColor: ff7979
+    hitEffect: massiveExplosion
+    despawnEffect: massiveExplosion
+  }
+}
+
+consumes: {
+  coolant: {
+    amount: 0.1
+  }
+}
+
+coolantMultiplier: 3
+
+requirements: [
+  titanium/250
+  graphite/200
+  silicon/150
+]
+
+category: turret
+research: {
+  parent: ripple
+  requirements: [
+    titanium/9200
+    graphite/7200
+    silicon/5200
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: abandonedWastes
+    }
+  ]
+}
+

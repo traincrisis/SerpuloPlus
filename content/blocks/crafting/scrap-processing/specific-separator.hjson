@@ -1,0 +1,110 @@
+type: MultiCrafter
+name: Specific Separator
+description: Separates slag into its mineral components, can be tuned for a specific output.
+size: 2
+health: 160
+itemCapacity: 10
+liquidCapacity: 40
+hasPower: true
+hasItems: true
+hasLiquids: true
+
+consumes: {
+  power: 1.0
+}
+
+jsonRecipes: [ # /!\ 'recipes' won't work as it is only for internal and Java mod use.
+    # One recipe = one JSON object (with the braces {})
+    {
+        name: tune-copper
+        localizedName: Tuned for Copper
+        input: {
+            items: ["scrap/1"]
+            liquids: ["slag/0.06666667"]
+        }
+        output: {
+            items: ["copper/1"]
+        }
+        craftTime: 30  # = 1 second
+        alwaysUnlocked: true
+    }
+    {
+        name: tune-lead
+        localizedName: Tuned for Lead
+        input: {
+            items: ["scrap/1"]
+            liquids: ["slag/0.06666667"]
+        }
+        output: {
+            items: ["lead/1"]
+        }
+        craftTime: 30  # = 1 second
+        alwaysUnlocked: true
+    }
+    {
+        name: tune-graphite
+        localizedName: Tuned for Graphite
+        input: {
+            items: ["scrap/1"]
+            liquids: ["slag/0.06666667"]
+        }
+        output: {
+            items: ["graphite/1"]
+        }
+        craftTime: 30  # = 1 second
+        alwaysUnlocked: true
+    }
+    {
+        name: tune-titanium
+        localizedName: Tuned for Titanium
+        input: {
+            items: ["scrap/1"]
+            liquids: ["slag/0.06666667"]
+        }
+        output: {
+            items: ["titanium/1"]
+        }
+        craftTime: 30  # = 1 second
+        alwaysUnlocked: true
+    }
+]
+ambientSound: none
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      # This looks for [blockname]-bottom
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: slag
+      padding: 2
+    }
+    {
+      # This looks for [blockname]-spinner
+      type: DrawRegion
+      suffix: "-spinner"
+      spinSprite: true
+      rotateSpeed: 3
+    }
+    {
+      # This draws the main [blockname].png sprite on top
+      type: DrawDefault
+    }
+  ]
+}
+
+requirements: [
+  copper/120
+  lead/120
+  titanium/120
+  thorium/120
+  plastanium/55
+  surge-alloy/90
+]
+
+category: crafting
+research: vaporizer

@@ -1,147 +1,189 @@
-name: Forsaken Spirit
-description: "Azathoth's younger and nicer brother. [scarlet]Avoid this doomsday machine at all cost."
-type: flying
 health: 2147483647
 armor: 2147483647
-speed: 0.5
-rotateSpeed: 2.0
+targetAir: true
+targetGround: true
+range: 360
 hitSize: 72
 flying: true
 lowAltitude: true
 hidden: true
+speed: 0.5
+rotateSpeed: 2.0
 
 engines: [
-  // Left Thruster
-  {
-    x: -22
-    y: -35
-    radius: 8
-    rotation: 270
-  }
-  // Right Thruster
-  {
-    x: 22
-    y: -35
-    radius: 8
-    rotation: 270
-  }
-  // Main Center Thruster
-  {
-    x: 0
-    y: -42
-    radius: 8
-    rotation: 270
-  }
+
+// Left Thruster
+
+{
+x: -22
+y: -35
+radius: 8
+rotation: 270
+}
+
+// Right Thruster
+
+{
+x: 22
+y: -35
+radius: 8
+rotation: 270
+}
+
+// Main Center Thruster
+
+{
+x: 0
+y: -42
+radius: 8
+rotation: 270
+}
 ]
 
 weapons: [
-  // Front Lasers
+  # --- Pair 1: Max-Homing Bullet Cannons (x2 = 2 pairs) ---
   {
-    name: spirit-laser
-    x: 11
-    y: 6
-    reload: 45
-    mirror: true
-    rotate: true
-    shootSound: explosionObviate
-    bullet: {
-      type: LaserBulletType
-      damage: 2147483647
-      length: 800
-      width: 60
-      colors: ["800000", "ff0000", "ffffff"]
-    }
-  }
-  // Back Lasers (Negative Y moves them to the rear)
-  {
-    name: spirit-laser
-    x: 15
-    y: -23
-    reload: 45
-    mirror: true
-    rotate: true
-    shootSound: explosionObviate
-    bullet: {
-      type: LaserBulletType
-      damage: 2147483647
-      length: 800
-      width: 60
-      colors: ["800000", "ff0000", "ffffff"]
-    }
-  }
-  // Main Side Cannons
-  {
-    name: spirit-bullet
-    x: 26
-    y: 14
-    reload: 3
-    mirror: true 
-    alternate: true
-    rotate: true
-    shootSound: shootScepter
-    bullet: {
-      type: BasicBulletType
-      speed: 12
-      damage: 2147483647
-      width: 25
-      height: 35
-      homingPower: 1
-      homingRange: 1500
-      lifetime: 100
-      splashDamage: 2147483647
-      splashDamageRadius: 80 
-      hitSound: explosionDull
-      despawnSound: explosionDull
-      fragBullets: 5
-      fragVelocityMin: 1
-      fragVelocityMax: 2
-      fragBullet: {
-        type: BasicBulletType
-        damage: 2147483647
-        speed: 10
-        homingPower: 1
-        splashDamage: 2147483647
-        splashDamageRadius: 40
-        hitSound: shockBullet
-        despawnSound: shockBullet
-      }
-    }
-  }
-  {
-    name: spirit-bullet
+    name: fs-homing-cannon
     x: 30
     y: -16
-    reload: 3
-    mirror: true 
-    alternate: true
-    rotate: true
-    shootSound: shootScepter
+    reload: 15
+    recoil: 2
+    mirror: true
+    shootSound: shootSpectre
     bullet: {
       type: BasicBulletType
-      speed: 12
+      speed: 8.5
       damage: 2147483647
-      width: 25
-      height: 35
-      homingPower: 1
-      homingRange: 1500
-      lifetime: 100
-      splashDamage: 2147483647
-      splashDamageRadius: 80 
-      hitSound: explosionDull
-      despawnSound: explosionDull
-      fragBullets: 5
-      fragVelocityMin: 1
-      fragVelocityMax: 2
+      lifetime: 60
+      width: 11
+      height: 18
+      homingPower: 0.5
+      homingRange: 360
+      frontColor: ff2424
+      backColor: 7a0000
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+  {
+    name: fs-homing-cannon
+    x: 20
+    y: -5
+    reload: 15
+    recoil: 2
+    mirror: true
+    shootSound: shootSpectre
+    bullet: {
+      type: BasicBulletType
+      speed: 8.5
+      damage: 2147483647
+      lifetime: 60
+      width: 11
+      height: 18
+      homingPower: 0.5
+      homingRange: 360
+      frontColor: ff4444
+      backColor: 7a0000
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+
+  # --- Pair 2: Laser Cannons (x2 = 2 pairs) ---
+  {
+    name: fs-laser-cannon
+    x: 15
+    y: -23
+    reload: 120
+    recoil: 2
+    mirror: true
+    shootSound: shootEclipse
+    bullet: {
+      type: LaserBulletType
+      damage: 2147483647
+      length: 300
+      width: 16
+      colors: [
+        7a0000
+        ff3b2f
+        ffffff
+      ]
+    }
+  }
+  {
+    name: fs-laser-cannon
+    x: 10
+    y: -10
+    reload: 120
+    recoil: 2
+    mirror: true
+    shootSound: shootEclipse
+    bullet: {
+      type: LaserBulletType
+      damage: 2147483647
+      length: 320
+      width: 18
+      colors: [
+        7a0000
+        ff5522
+        ffffff
+      ]
+    }
+  }
+
+  # --- Single Point Defense Cannon ---
+  {
+    name: fs-point-defense
+    x: 0
+    y: 15
+    reload: 10
+    mirror: false
+    targetInterval: 5
+    targetSwitchInterval: 10
+    shootSound: shootLaser
+    bullet: {
+      type: BulletType
+      damage: 2147483647
+      maxRange: 220
+      hitEffect: hitLaser
+    }
+  }
+
+  # --- Pair 3: Frag Bullet Cannons (1 pair) ---
+  {
+    name: fs-frag-cannon
+    x: 5
+    y: -10
+    reload: 30
+    recoil: 3
+    mirror: true
+    shootSound: shootRipple
+    bullet: {
+      type: BasicBulletType
+      speed: 7.5
+      damage: 2147483647
+      lifetime: 40
+      width: 12
+      height: 18
+      fragBullets: 8
+      fragVelocityMin: 0.5
+      fragVelocityMax: 1.1
+      fragLifeMin: 0.4
+      fragLifeMax: 0.9
       fragBullet: {
         type: BasicBulletType
+        speed: 6.5
         damage: 2147483647
-        speed: 10
-        homingPower: 1
-        splashDamage: 2147483647
-        splashDamageRadius: 40
-        hitSound: shockBullet
-        despawnSound: shockBullet
+        lifetime: 24
+        width: 7
+        height: 11
+        frontColor: ff6644
+        backColor: 7a0000
       }
+      frontColor: ff2424
+      backColor: 7a0000
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
     }
   }
 ]

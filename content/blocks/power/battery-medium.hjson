@@ -1,0 +1,15 @@
+name: Medium Battery
+description: Stores power in times of surplus energy. Outputs power in times of deficit. Higher capacity than a standard battery.
+type: Battery
+size: 2
+category: power
+requirements: [
+  copper/50
+  lead/100
+  silicon/25
+]
+consumes: {
+  powerBuffered: 20000
+} 
+ 
+research: battery

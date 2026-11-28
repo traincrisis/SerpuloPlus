@@ -1,0 +1,18 @@
+type: Drill
+name: Compact Titanium Drill
+description: An advanced drill, derived from the pneumatic drill. Mines at a faster pace than a pneumatic drill. Smaller than a standard titanium drill. Cannot be boosted.
+size: 1
+tier: 3
+health: 90
+drillTime: 680
+hasLiquids: false
+itemCapacity: 20
+
+requirements: [
+  silicon/10
+  graphite/13
+  titanium/18
+]
+
+category: production
+research: titanium-drill

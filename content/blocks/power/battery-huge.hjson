@@ -1,0 +1,17 @@
+name: Huge Battery
+description: Stores power in times of surplus energy. Outputs power in times of deficit. Higher capacity than a large battery.
+type: Battery
+size: 4
+category: power
+requirements: [
+  lead/300
+  titanium/40
+  thorium/10
+  silicon/45
+  phase-fabric/5
+]
+consumes: {
+  powerBuffered: 80000
+} 
+ 
+research: battery-large

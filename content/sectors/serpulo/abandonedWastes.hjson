@@ -1,0 +1,26 @@
+localizedName: Abandoned Wastes
+description: "A cratered waste in the Salt Flats that was heavily fortified by the enemies. The old wars reached even here. Fend off the waves and research the technology."
+# how good is this description aswell.
+
+sector: 101
+planet: serpulo
+difficulty: 5.2
+captureWave: 35
+
+research: {
+  parent: windsweptIslands
+  objectives: [
+    {
+      type: SectorComplete
+      preset: windsweptIslands
+    }
+    {
+      type: SectorComplete
+      preset: stainedMountains
+    }
+    {
+      type: Research
+      content: titanium
+    }
+  ]
+}

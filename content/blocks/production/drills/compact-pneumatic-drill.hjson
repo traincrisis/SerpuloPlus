@@ -1,0 +1,17 @@
+type: Drill
+name: Compact Pneumatic Drill
+description: An improved drill, capable of mining titanium. Mines at a faster pace than a mechanical drill. Smaller than a standard pneumatic drill. Cannot be boosted.
+size: 1
+tier: 3
+health: 90
+drillTime: 800
+hasLiquids: false
+itemCapacity: 10
+
+requirements: [
+  copper/9
+  graphite/5
+]
+
+category: production
+research: pneumatic-drill

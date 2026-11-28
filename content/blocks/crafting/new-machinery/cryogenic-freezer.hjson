@@ -41,7 +41,7 @@ drawer: {
     {
       type: DrawFlame
       # Inner color (Alloy glow)
-      flameColor: 99c9ff
+      flameColor: d7f9ff
       # Border color you requested
     }
   ]

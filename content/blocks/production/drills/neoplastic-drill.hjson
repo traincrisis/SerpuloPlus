@@ -1,6 +1,6 @@
 type: Drill
 name: Neoplastic Drill
-description: A highly advanced drill, derived from the surge drill. Mines at a faster pace than a surge drill. 
+description: A highly advanced drill, derived from the surge drill. Mines at a faster pace than a surge drill.
 size: 4
 health: 280
 tier: 6

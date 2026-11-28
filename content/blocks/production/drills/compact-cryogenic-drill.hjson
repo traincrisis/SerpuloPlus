@@ -1,0 +1,18 @@
+type: Drill
+name: Compact Cryogenic Drill
+description: An extremely advanced drill, derived from the neoplastic drill. Mines at a faster pace than a neoplastic drill. Smaller than a standard cryogenic drill. Cannot be boosted.
+size: 3
+tier: 6
+health: 170
+drillTime: 160
+hasLiquids: false
+itemCapacity: 60
+
+requirements: [
+  silicon/30
+  surge-alloy/33
+  cryogenic-alloy/38
+]
+
+category: production
+research: cryogenic-drill

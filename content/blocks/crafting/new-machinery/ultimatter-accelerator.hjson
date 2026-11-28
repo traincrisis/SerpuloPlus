@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Ultimatter Accelerator
-description: "Accelerates nanoparticles of cryogenic alloys to transform it into its anomalous form."
+description: "Accelerates the elementary particles of cryogenic alloys to quark-gluon plasma, solidifying into its anomalous form."
 size: 3
 hasPower: true
 hasItems: true
@@ -39,8 +39,10 @@ drawer: {
     {
       type: DrawFlame
       # Inner color (Alloy glow)
-      flameColor: f3d4ff
+      flameColor: f0ccff
       # Border color you requested
+      flameRadius: 3
+      flameRadiusMag: 1
     }
   ]
 }

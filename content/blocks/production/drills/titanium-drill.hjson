@@ -27,4 +27,17 @@ requirements: [
 ]
 
 category: production
-research: pneumatic-drill
+research: {
+  parent: pneumatic-drill
+  requirements: [
+    silicon/600
+    graphite/700
+    titanium/1000
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: abandonedWastes
+    }
+  ]
+}

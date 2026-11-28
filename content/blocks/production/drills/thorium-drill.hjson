@@ -1,6 +1,6 @@
 type: Drill
 name: Thorium Drill
-description: An industrial drill, derived from the Titanium Drill. Mines at a faster pace than a titanium drill.
+description: An industrial drill, derived from the titanium drill. Mines at a faster pace than a titanium drill.
 size: 2
 tier: 4
 health: 210

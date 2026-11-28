@@ -1,0 +1,18 @@
+type: Drill
+name: Compact Surge Drill
+description: An improved industrial drill, derived from the thorium drill. Mines at a faster pace than a thorium drill. Smaller than a standard surge drill. Cannot be boosted.
+size: 2
+tier: 5
+health: 115
+drillTime: 420
+hasLiquids: false
+itemCapacity: 40
+
+requirements: [
+  silicon/20
+  graphite/23
+  surge-alloy/28
+]
+
+category: production
+research: surge-drill

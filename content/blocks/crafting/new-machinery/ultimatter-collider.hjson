@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Ultimatter Collider
-description: "Accelerates nanoparticles of cryogenic alloys to transform it into its anomalous form. Requires phase fabric for collider shielding."
+description: "Accelerates the elementary particles of cryogenic alloys to quark-gluon plasma, solidifying into its anomalous form. Requires phase fabric for collider shielding."
 size: 4
 hasPower: true
 hasItems: true
@@ -41,8 +41,8 @@ drawer: {
     # Re-added the flame layer
     {
       type: DrawFlame
-      flameColor: f3d4ff
-      flameRadius: 5.5
+      flameColor: f0ccff
+      flameRadius: 6
       flameRadiusMag: 2.5
     }
   ]

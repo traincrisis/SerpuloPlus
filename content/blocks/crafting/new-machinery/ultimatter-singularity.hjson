@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Ultimatter Singularity
-description: "Accelerates nanoparticles of cryogenic alloys to transform it into its anomalous form. Requires phase fabric for collider shielding, and lubricant to operate."
+description: "Accelerates the elementary particles of cryogenic alloys to quark-gluon plasma, solidifying into its anomalous form. Requires phase fabric for collider shielding, and lubricant to operate."
 size: 5
 hasPower: true
 hasItems: true
@@ -19,7 +19,7 @@ consumes: {
     phase-fabric/15
   ]
   liquids: [
-    cryofluid/1.16666666667
+    quantofluid/1.16666666667
     water/1
     lubricant/1.16666666667
   ]
@@ -42,7 +42,7 @@ drawer: {
     # Re-added the flame layer
     {
       type: DrawFlame
-      flameColor: f3d4ff
+      flameColor: f0ccff
       flameRadius: 7.5
       flameRadiusMag: 2.5
     }
