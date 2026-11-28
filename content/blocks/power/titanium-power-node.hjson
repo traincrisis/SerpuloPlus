@@ -16,7 +16,7 @@ requirements: [
 
 category: power
 research: {
-  parent: pneumatic-drill
+  parent: power-node
   requirements: [
     titanium/100
     lead/300
